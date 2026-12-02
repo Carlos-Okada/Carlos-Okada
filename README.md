@@ -20,7 +20,7 @@ Faço o marketing dos meus próprios produtos: tráfego pago, SEO, Pinterest e Y
 
 ### 💼 Disponível para
 
-Vagas **100% remotas** em desenvolvimento Python, IA aplicada ou automação.
+Vagas **100% remotas** em IA aplicada, automação ou operações com IA.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-carloseduokada-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carloseduokada/)
 [![Selah](https://img.shields.io/badge/App-Selah-111827)](https://selahdevotional.app)
